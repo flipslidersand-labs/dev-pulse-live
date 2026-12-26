@@ -8,6 +8,16 @@ Displays push commits, pull requests, and issues as they happen — updated live
 Phoenix LiveView + Elixir で構築したリアルタイム GitHub アクティビティダッシュボード。
 GitHub Webhooks と REST API ポーラーにより、push コミット・PR・Issue をリアルタイムで表示します。
 
+## Status / 現状
+
+- Updated: 2026-12-26
+- Stage: The live dashboard, webhook receiver and event filters are done. Feature work ended in August 2026. Whether the deployed app is running now has not been checked.
+- Next: Nothing is planned. There are no open issues or pull requests.
+
+- 更新日: 2026-12-26
+- 段階: GitHub の動きをすぐ表示する画面、Webhook の受信、種類での絞り込みはできている。機能の追加は 2026 年 8 月まで。今の稼働は未確認。
+- 次にやること: 決まった予定はない。open の issue と PR は 0 件。
+
 ## Features / 機能
 
 - Real-time event stream via Phoenix PubSub / LiveView / Phoenix PubSub / LiveView によるリアルタイムイベントストリーム
