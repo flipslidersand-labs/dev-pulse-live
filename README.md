@@ -18,6 +18,11 @@ GitHub Webhooks と REST API ポーラーにより、push コミット・PR・Is
 - 段階: GitHub の動きをすぐ表示する画面、Webhook の受信、種類での絞り込みはできている。機能の追加は 2026 年 8 月まで。今の稼働は未確認。
 - 次にやること: 決まった予定はない。open の issue と PR は 0 件。
 
+## Analysis / 分析
+
+- [Analysis](docs/analysis.md) (Japanese): guidelines for changes, assessment, and improvements / 改修の指針・観点別の評価・改善点
+- [Metrics](docs/metrics.csv): weekly commits, pull requests, and issues / 週ごとのコミット・PR・Issue など
+
 ## Features / 機能
 
 - Real-time event stream via Phoenix PubSub / LiveView / Phoenix PubSub / LiveView によるリアルタイムイベントストリーム
