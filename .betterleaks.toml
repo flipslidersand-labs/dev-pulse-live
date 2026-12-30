@@ -1,0 +1,11 @@
+# .gitleaks.toml の例外を betterleaks v2 の filter に移した(betterleaks は [[allowlists]] を読めない)。
+# fs の走査ではトップのファイルの path が ./ で始まるので、path の正規表現は (\./)? を許す。
+
+# Phoenix dev/test secret_key_base (non-production)。betterleaks は同じ値を generic-password で報告するので、規則に足した
+filter = '''
+intersects(finding.rule_id, ["generic-api-key", "generic-password"])
+&& matchesAny(attributes["path"], [`^(\./)?config/(dev|test)\.exs$`])
+'''
+
+[extend]
+useDefault = true
